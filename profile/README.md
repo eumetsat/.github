@@ -1,13 +1,11 @@
-<p align="center">
+<p align="leftter">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/eumetsat-logo-white.png">
-    <img src="assets/eumetsat-logo-black.png" alt="EUMETSAT" width="360">
+    <img src="assets/eumetsat-logo-black.png" alt="EUMETSAT" width="300">
   </picture>
 </p>
 
-<h1 align="left">EUMETSAT on GitHub</h1>
-
-Welcome to the EUMETSAT GitHub organisation.
+Welcome to the EUMETSAT **public** GitHub organisation.
 
 EUMETSAT develops and operates satellite systems that provide essential observations of the atmosphere, oceans and climate. This GitHub organisation brings together open-source software, technical developments, data-access tools and practical learning resources that support the use of EUMETSAT data and services. Our repositories support developers, researchers, operational users and the wider Earth-observation community in discovering, accessing, processing and making use of satellite data.
 
