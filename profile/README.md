@@ -5,13 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">EUMETSAT on GitHub</h1>
-
-<p align="center">
-  <strong>Open-source software, tools and learning resources for Earth observation.</strong>
-</p>
-
----
+<h1 align="left">EUMETSAT on GitHub</h1>
 
 Welcome to the EUMETSAT GitHub organisation.
 
