@@ -5,7 +5,9 @@
   </picture>
 </p>
 
-Welcome to the EUMETSAT **public** GitHub organisation.
+## Welcome to the [**EUMETSAT**](https://www.eumetsat.int/) **public** GitHub
+
+---
 
 EUMETSAT develops and operates satellite systems that provide essential observations of the atmosphere, oceans and climate. This GitHub organisation brings together open-source software, technical developments, data-access tools and practical learning resources that support the use of EUMETSAT data and services. Our repositories support developers, researchers, operational users and the wider Earth-observation community in discovering, accessing, processing and making use of satellite data.
 
@@ -21,10 +23,8 @@ A selection of projects from across the organisation:
 ### Learning and user resources
 
 - [**learn-olci**](https://github.com/eumetsat/learn-olci) — Jupyter notebooks for working with the Copernicus Sentinel-3 OLCI sensor for marine applications.
-- [**learn-slstr**](https://github.com/eumetsat/learn-slstr) — Jupyter notebooks for working with the Copernicus Sentinel-3 SLSTR sensor for marine applications.
+- [**nero-winter-school-2025**](https://github.com/eumetsat/nero-winter-school-2025) — Jupyter notebooks from the 2025 NERO winter school.
 - [**learn-osi-saf-sst**](https://github.com/eumetsat/learn-osi-saf-sst) — Learning resources for OSI SAF sea-surface temperature products.
-- [**learn-osi-saf-sea-ice**](https://github.com/eumetsat/learn-osi-saf-sea-ice) — Learning resources for OSI SAF sea-ice products.
-- [**learn-osi-saf-wind**](https://github.com/eumetsat/learn-osi-saf-wind) — Learning resources for OSI SAF wind products.
 
 ## Get involved
 
