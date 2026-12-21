@@ -1,7 +1,7 @@
 <p align="leftter">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/eumet-logo-white.png">
-    <img src="assets/eumet-logo-black.png" alt="EUMETSAT" width="300">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/eumet-logo-white.svg">
+    <img src="assets/eumet-logo-black.svg" alt="EUMETSAT" width="300">
   </picture>
 </p>
 
